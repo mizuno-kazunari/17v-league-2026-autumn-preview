@@ -1,43 +1,43 @@
 {
   "sample": false,
-  "updatedAt": "2026-12-06T23:59:00+09:00",
+  "updatedAt": "2026-12-18T23:59:00+09:00",
   "contestId": "128015",
   "teamRanking": [
     {
       "rank": 1,
       "teamId": "nekojyaku",
       "name": "猫雀カルテット",
-      "score": 167.8,
-      "games": 4
+      "score": 187,
+      "games": 6
     },
     {
       "rank": 2,
-      "teamId": "pandaz",
-      "name": "PANDAaaaZ",
-      "score": -29.7,
-      "games": 4
+      "teamId": "koneko",
+      "name": "小猫熊",
+      "score": -32.9,
+      "games": 6
     },
     {
       "rank": 3,
-      "teamId": "koneko",
-      "name": "小猫熊",
-      "score": -64.1,
-      "games": 4
+      "teamId": "pandaz",
+      "name": "PANDAaaaZ",
+      "score": -34.9,
+      "games": 6
     },
     {
       "rank": 4,
       "teamId": "apple",
       "name": "お前をApple牌",
-      "score": -74,
-      "games": 4
+      "score": -119.2,
+      "games": 6
     }
   ],
   "playerScores": [
     {
       "rank": 1,
-      "name": "笹子ジュン",
-      "team": "PANDAaaaZ",
-      "score": 71.5,
+      "name": "mikicat",
+      "team": "猫雀カルテット",
+      "score": 64.1,
       "games": 1
     },
     {
@@ -49,9 +49,9 @@
     },
     {
       "rank": 3,
-      "name": "おすぎさん",
-      "team": "猫雀カルテット",
-      "score": 55.3,
+      "name": "小悪魔デビル",
+      "team": "小猫熊",
+      "score": 58.6,
       "games": 1
     }
   ],
@@ -66,19 +66,19 @@
     },
     {
       "rank": 2,
+      "name": "mikicat",
+      "team": "猫雀カルテット",
+      "score": 64.1,
+      "date": "12/18 1戦目",
+      "note": "44,100点"
+    },
+    {
+      "rank": 3,
       "name": "South3",
       "team": "猫雀カルテット",
       "score": 59.5,
       "date": "12/6 1戦目",
       "note": "39,500点"
-    },
-    {
-      "rank": 3,
-      "name": "おすぎさん",
-      "team": "猫雀カルテット",
-      "score": 55.3,
-      "date": "11/6 2戦目",
-      "note": "35,300点"
     }
   ],
   "days": {
@@ -190,6 +190,62 @@
             "rank": 4,
             "points": 18900,
             "score": -41.1
+          }
+        }
+      ]
+    },
+    "2026-12-18": {
+      "games": [
+        {
+          "koneko": {
+            "name": "かずなり",
+            "rank": 3,
+            "points": 12600,
+            "score": -27.4
+          },
+          "apple": {
+            "name": "柊なゆた",
+            "rank": 4,
+            "points": 8000,
+            "score": -52.0
+          },
+          "pandaz": {
+            "name": "相川 翔",
+            "rank": 2,
+            "points": 35300,
+            "score": 15.3
+          },
+          "nekojyaku": {
+            "name": "mikicat",
+            "rank": 1,
+            "points": 44100,
+            "score": 64.1
+          }
+        },
+        {
+          "koneko": {
+            "name": "小悪魔デビル",
+            "rank": 1,
+            "points": 38600,
+            "score": 58.6
+          },
+          "apple": {
+            "name": "シュウ.s",
+            "rank": 2,
+            "points": 26800,
+            "score": 6.8
+          },
+          "pandaz": {
+            "name": "笹子ジュン",
+            "rank": 3,
+            "points": 19500,
+            "score": -20.5
+          },
+          "nekojyaku": {
+            "name": "おすぎさん",
+            "rank": 4,
+            "points": 15100,
+            "score": -44.9
           }
         }
       ]
