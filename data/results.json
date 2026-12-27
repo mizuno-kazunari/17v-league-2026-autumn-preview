@@ -7,29 +7,29 @@
       "rank": 1,
       "teamId": "nekojyaku",
       "name": "猫雀カルテット",
-      "score": 171,
-      "games": 7
+      "score": 251.5,
+      "games": 8
     },
     {
       "rank": 2,
       "teamId": "koneko",
       "name": "小猫熊",
-      "score": 18.6,
-      "games": 7
+      "score": -29.3,
+      "games": 8
     },
     {
       "rank": 3,
       "teamId": "pandaz",
       "name": "PANDAaaaZ",
-      "score": -29.9,
-      "games": 7
+      "score": -56.7,
+      "games": 8
     },
     {
       "rank": 4,
       "teamId": "apple",
       "name": "お前をApple牌",
-      "score": -159.7,
-      "games": 7
+      "score": -165.5,
+      "games": 8
     }
   ],
   "playerScores": [
@@ -42,22 +42,30 @@
     },
     {
       "rank": 2,
+      "name": "おすぎさん",
+      "team": "猫雀カルテット",
+      "score": 90.9,
+      "games": 3
+    },
+    {
+      "rank": 3,
       "name": "mikicat",
       "team": "猫雀カルテット",
       "score": 64.1,
       "games": 1
-    },
-    {
-      "rank": 3,
-      "name": "まっつん",
-      "team": "猫雀カルテット",
-      "score": 53,
-      "games": 2
     }
   ],
   "topScores": [
     {
       "rank": 1,
+      "name": "おすぎさん",
+      "team": "猫雀カルテット",
+      "score": 80.5,
+      "date": "12/27 2戦目",
+      "note": "60,500点"
+    },
+    {
+      "rank": 2,
       "name": "笹子ジュン",
       "team": "PANDAaaaZ",
       "score": 71.5,
@@ -65,20 +73,12 @@
       "note": "51,500点"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "mikicat",
       "team": "猫雀カルテット",
       "score": 64.1,
       "date": "12/18 1戦目",
       "note": "44,100点"
-    },
-    {
-      "rank": 3,
-      "name": "South3",
-      "team": "猫雀カルテット",
-      "score": 59.5,
-      "date": "12/6 1戦目",
-      "note": "39,500点"
     }
   ],
   "days": {
@@ -276,6 +276,32 @@
             "rank": 3,
             "points": 24000,
             "score": -16
+          }
+        },
+        {
+          "koneko": {
+            "name": "さくら猫",
+            "rank": 4,
+            "points": 12100,
+            "score": -47.9
+          },
+          "apple": {
+            "name": "緑辺ザウルス",
+            "rank": 2,
+            "points": 14200,
+            "score": -5.8
+          },
+          "pandaz": {
+            "name": "笹子ジュン",
+            "rank": 3,
+            "points": 13200,
+            "score": -26.8
+          },
+          "nekojyaku": {
+            "name": "おすぎさん",
+            "rank": 1,
+            "points": 60500,
+            "score": 80.5
           }
         }
       ]
